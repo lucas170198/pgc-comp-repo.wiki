@@ -13,6 +13,7 @@ O objetivo do primeiro capítulo é introduzir a notação e conceitos básicos,
 * Distribuição de probabilidade
 * Comprimento médio
 * Teorema de Kraft McMillan
+  * Código ótimo é livre de prefixo
 * Entropia
   * Definição
   * Entropia como lower bound para comprimento médio de bits (Lema 3.1.2, 3.1.3)
