@@ -5,13 +5,13 @@
 * Distribuição de probabilidade
 * Comprimento médio
 * Entropia
- *  Definição
- * Entropia como lower bound para comprimento médio de bits
+  * Definição
+  * Entropia como lower bound para comprimento médio de bits
 * Teorema de Kraft McMillan
 # Códigos com probabilidades
 * Huffman
- * Descrição
- * Prova de corretude
- * Relação com teorema de Kraft-McMillan e entropia
- * Aplicação?
+  * Descrição
+  * Prova de corretude
+  * Relação com teorema de Kraft-McMillan e entropia
+  * Aplicação?
 
