@@ -12,10 +12,11 @@ O objetivo do primeiro capítulo é introduzir a notação e conceitos básicos,
 * Códigos de comprimento fixo/variável, unicamente decodificável, livre de prefixo
 * Distribuição de probabilidade
 * Comprimento médio
+* Teorema de Kraft McMillan
 * Entropia
   * Definição
-  * Entropia como lower bound para comprimento médio de bits
-* Teorema de Kraft McMillan
+  * Entropia como lower bound para comprimento médio de bits (Lema 3.1.2, 3.1.3)
+
 # Códigos com probabilidades
 * Huffman
   * Descrição
